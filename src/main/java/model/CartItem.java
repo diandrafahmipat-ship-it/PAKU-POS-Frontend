@@ -1,13 +1,5 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
- */
 package model;
 
-/**
- *
- * @author acer_
- */
 public class CartItem {
 
     private Product product;
@@ -27,7 +19,7 @@ public class CartItem {
     }
 
     public double getSubTotal() {
-        return product.getPrice() * quantity;
+        return product.getHargaSatuan() * quantity;
     }
 
     public Product getProduct() {

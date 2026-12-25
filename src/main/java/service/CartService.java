@@ -1,18 +1,10 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
- */
 package service;
 
-import java.util.List;
 import java.util.ArrayList;
+import java.util.List;
 import model.CartItem;
 import model.Product;
 
-/**
- *
- * @author acer_
- */
 public class CartService {
 
     private List<CartItem> items = new ArrayList<>();
@@ -25,13 +17,10 @@ public class CartService {
                 break;
             }
         }
-
         if (exItems != null) {
             exItems.addQuantity();
-
         } else {
             items.add(new CartItem(product, 1));
-
         }
     }
 
@@ -43,7 +32,6 @@ public class CartService {
                 break;
             }
         }
-
         if (targetItem != null) {
             targetItem.reduceQuantity();
             if (targetItem.getQuantity() <= 0) {
@@ -61,7 +49,6 @@ public class CartService {
         for (CartItem item : items) {
             total += item.getSubTotal();
         }
-
         return total;
     }
 
@@ -71,9 +58,9 @@ public class CartService {
             CartItem item = items.get(i);
             sb.append(item.getQuantity())
                     .append("x ")
-                    .append(item.getProduct().getName())
+                    .append(item.getProduct().getNamaMenu())
                     .append(" (Rp")
-                    .append(item.getSubTotal())
+                    .append((long) item.getSubTotal())
                     .append(")");
             if (i < items.size() - 1) {
                 sb.append(", ");

@@ -1,0 +1,6 @@
+projectKey=PAKU-POS
+serverUrl=http://localhost:9000
+serverVersion=26.9.0.129388
+dashboardUrl=http://localhost:9000/dashboard?id=PAKU-POS
+ceTaskId=ffbd14cc-c777-4fa6-9385-89ca9f2b5448
+ceTaskUrl=http://localhost:9000/api/ce/task?id=ffbd14cc-c777-4fa6-9385-89ca9f2b5448
